@@ -42,5 +42,63 @@
     }
   ],
   "analysisStatus": "PASS",
-  "scientificValidityAssessed": false
+  "scientificValidityAssessed": false,
+  "weights": [
+    {
+      "code": "X01",
+      "percent": 7.0667
+    },
+    {
+      "code": "X02",
+      "percent": 6.3487
+    },
+    {
+      "code": "X03",
+      "percent": 8.8314
+    },
+    {
+      "code": "X04",
+      "percent": 6.2443
+    },
+    {
+      "code": "X07",
+      "percent": 8.0884
+    },
+    {
+      "code": "X08",
+      "percent": 5.695
+    },
+    {
+      "code": "X09",
+      "percent": 7.6241
+    },
+    {
+      "code": "X11",
+      "percent": 7.8812
+    },
+    {
+      "code": "X14",
+      "percent": 7.0653
+    },
+    {
+      "code": "X15",
+      "percent": 7.189
+    },
+    {
+      "code": "X16",
+      "percent": 6.1809
+    },
+    {
+      "code": "X17",
+      "percent": 6.4842
+    },
+    {
+      "code": "X05",
+      "percent": 8.2358
+    },
+    {
+      "code": "X06",
+      "percent": 7.0651
+    }
+  ]
 }

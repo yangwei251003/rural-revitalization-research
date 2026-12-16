@@ -19,5 +19,6 @@ def main():
  fig.text(.5,.025,"NOT OBSERVED DATA  |  31 schema labels × 8 years  |  Seed 20261026  |  No regional or policy inference",ha="center",fontsize=10,color="#61ddc9")
  fig.tight_layout(rect=[0,.06,1,.91]);a.out.mkdir(parents=True,exist_ok=True);fig.savefig(a.out/"demo-summary.png",dpi=150);plt.close(fig)
  summary={"identity":"SYNTHETIC DEMO — NOT OBSERVED DATA","rows":248,"years":[2015,2022],"indicators":14,"seed":20261026,"meanTrend":[{"year":int(y),"score":float(v)} for y,v in zip(trend["年份"],trend["全国均值"])],"analysisStatus":manifest["status"],"scientificValidityAssessed":False}
+ summary["weights"]=[{"code":code,"percent":float(value)} for code,value in zip(codes,weights["权重(%)"])]
  (a.out/"demo-summary.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 if __name__=="__main__":main()
